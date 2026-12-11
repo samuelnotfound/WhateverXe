@@ -67,7 +67,7 @@ This branch builds `WhateverXe.kext` from the 0.8.6 Deep Idle fork. The X1605VA 
 | `-wex-s0-csb-resync` | Resynchronizes the retained GPU submission state on Deep Idle wake. See [upstream issue #117](https://github.com/b00t0x/WhateverXe/issues/117) and [fork commit `cbf3321`](https://github.com/brandonedley/WhateverXe/commit/cbf332132918aa25c759ceb8481cb135b4824fe8). |
 | `-wex-d13-dc9-pwroff` | Releases the display power wells for Deep Idle and restores the eDP panel and color state on wake. See [fork commit `0995f79`](https://github.com/brandonedley/WhateverXe/commit/0995f79f8bd52eef91c73803e13a898f025f986b). |
 | `-wex-noccs` | Applies the workaround for the Gen12 LP compute-ring hang by using the render engine for compute. See [upstream issue #163](https://github.com/b00t0x/WhateverXe/issues/163) and [fork commit `c66c3e2`](https://github.com/brandonedley/WhateverXe/commit/c66c3e215379ec25cb3c89ba9aade9d0f4b28b18). |
-| `wexpaneltype=9` | Uses VBT profile 9 when the firmware requests EDID-based selection and the parser finds no panel candidate. The option replaces the X1605VA OpenCore patch that rewrote the VBT parser in the kext binary. See [fork commit `d6a8611`](https://github.com/brandonedley/WhateverXe/commit/d6a8611f7ff5e64e315036c940d9c2a919e04932). |
+| `wexpaneltype=9` | Uses VBT profile 9 when the firmware requests EDID-based selection and the parser finds no panel candidate. See [fork commit `d6a8611`](https://github.com/brandonedley/WhateverXe/commit/d6a8611f7ff5e64e315036c940d9c2a919e04932). |
 
 The 0.8.6 base was released in [upstream PR #231](https://github.com/b00t0x/WhateverXe/pull/231). The optional fixes above are direct fork commits. The linked issue numbers refer to the original reports.
 
