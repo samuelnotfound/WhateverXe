@@ -58,6 +58,19 @@ Graphicsは`/Library`への配置とAuxKC生成を行い、Systemファイルや
 
 ## 設定
 
+### ASUS X1605VA
+
+このフォークには X1605VA 向けの Deep Idle とグラフィックスの修正が含まれます。X1605VA では以下の任意のブート引数を使います。
+
+| ブート引数 | 用途と出典 |
+| --- | --- |
+| `-wex-s0-csb-resync` | Deep Idle から復帰するときに GPU のコマンド投入状態を再同期します。[上流の issue #117](https://github.com/b00t0x/WhateverXe/issues/117) と [フォークのコミット `cbf3321`](https://github.com/brandonedley/WhateverXe/commit/cbf332132918aa25c759ceb8481cb135b4824fe8) を参照してください。 |
+| `-wex-d13-dc9-pwroff` | Deep Idle でディスプレイの電源ウェルを解放し、復帰時に eDP パネルと色設定を復元します。[フォークのコミット `0995f79`](https://github.com/brandonedley/WhateverXe/commit/0995f79f8bd52eef91c73803e13a898f025f986b) を参照してください。 |
+| `-wex-noccs` | レンダリングエンジンでコンピュート処理を実行し、Gen12 LP のコンピュートリングのハングを回避します。[上流の issue #163](https://github.com/b00t0x/WhateverXe/issues/163) と [フォークのコミット `c66c3e2`](https://github.com/brandonedley/WhateverXe/commit/c66c3e215379ec25cb3c89ba9aade9d0f4b28b18) を参照してください。 |
+| `wexpaneltype=9` | ファームウェアが EDID による選択を指定し、パーサーがパネル候補を見つけられない場合に VBT プロファイル 9 を使います。[フォークのコミット `d6a8611`](https://github.com/brandonedley/WhateverXe/commit/d6a8611f7ff5e64e315036c940d9c2a919e04932) を参照してください。 |
+
+Deep Idle 対応のフォークは [上流の PR #231](https://github.com/b00t0x/WhateverXe/pull/231) の 0.8.6 をベースにしています。このリポジトリでは、その修正を [上流の PR #270](https://github.com/b00t0x/WhateverXe/pull/270) の 0.8.7 に統合しています。上記の修正はフォークに直接コミットされたもので、issue 番号は元の報告を示します。
+
 ### 必須ブート引数
 
 OpenCoreの`boot-args`に追加します。
